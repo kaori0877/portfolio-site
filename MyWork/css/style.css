@@ -1,0 +1,428 @@
+@charset "UTF-8";
+
+body {
+    font-family: 'Arial';
+    color: #24292E;
+    text-align: center;
+    margin: 0 auto;
+}
+
+
+li {
+    list-style: none;
+}
+
+
+a {
+    text-decoration: none;
+    color: #24292E;
+}
+
+
+.container {
+    max-width: 960px;
+    padding: 0 4%;
+    margin: 0 auto;
+    text-align: center;
+}
+
+
+/* header */
+.header-title img{
+    width: calc(120vw / 375 * 100);
+    margin-top: calc(20vw / 375 * 100);
+    color: #2B3137;
+    margin-bottom: calc(3vw / 375 * 100);
+}
+
+
+nav li img {
+    width: calc(20vw / 375 * 100);
+}
+
+
+nav ul {
+    display: flex;
+    column-gap: calc(20vw / 375 * 100);
+    justify-content: center;
+    margin-bottom: calc(10vw / 375 * 100);
+}
+
+
+nav li a {
+    font-size: calc(11.8vw / 375 * 100);
+}
+
+
+/* main */
+.main-visual {
+    background-image: url(../img/mainvisual-sp.jpg);
+    background-size: cover;
+    background-position: center center;
+    width: 100%;
+    height: calc(420vw / 375 * 100);
+}
+
+
+/* about */
+#about {
+    margin-top: calc(80vw / 375 * 100);
+    margin-bottom: calc(68vw / 375 * 100);
+}
+
+
+.about-title {
+    font-size: calc(21vw / 375 * 100);
+}
+
+
+#about ul {
+    margin-top: calc(43vw / 375 * 100);
+    margin-bottom: calc(25vw / 375 * 100);
+}
+
+
+#about ul li {
+    font-size: calc(13.4vw / 375 * 100);
+    text-align: left;
+    line-height: calc(16vw / 375 * 100);
+}
+
+
+#about ul li:first-child {
+    margin-bottom: calc(30vw / 375 * 100);
+}
+
+
+.about-text {
+    text-align: left;
+    font-size: calc(14.4vw / 375 * 100);
+    line-height: calc(25vw / 375 * 100);
+}
+
+
+/* works */
+#works {
+    margin-bottom: calc(65vw / 375 * 100);
+}
+
+
+.works-title {
+    font-size: calc(21vw / 375 * 100);
+    margin-bottom: calc(40vw / 375 * 100);
+}
+
+
+#works ul li img {
+    width: calc(345vw / 375 * 100);
+    margin-bottom: calc(23vw / 375 * 100);
+}
+
+
+/* news */
+.news-title {
+    font-size: calc(21vw / 375 * 100);
+    margin-bottom: calc(40vw / 375 * 100);
+}
+
+
+#news dl {
+    text-align: left;
+}
+
+
+#news dd {
+    font-size: calc(14.4vw / 375 * 100);
+    margin-left: 4vw;
+    padding-bottom: 3vw;
+    width: 83vw;
+    line-height: 5.3vw;
+}
+
+
+#news dt {
+    font-size: calc(14.4vw / 375 * 100);
+    margin-top: calc(15vw / 375 * 100);
+    margin-left: 4vw;
+}
+
+
+.dl-line {
+    border-bottom: solid 0.1vw #C8C8C8;
+}
+
+
+.dl-line:first-child {
+    border-top: solid 0.1vw #C8C8C8;
+}
+
+ 
+/* contact */
+.contact-title {
+    font-size: calc(24vw / 375 * 100);
+    margin-bottom: calc(40vw / 375 * 100);
+}
+
+
+#contact {
+    padding-top: calc(79vw / 375 * 100);
+    padding-bottom: calc(71vw / 375 * 100);
+}
+
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    margin-bottom: calc(10vw / 375 * 100);
+}
+
+
+.contact-form label {
+    font-size: calc(14.4vw / 375 * 100);
+    
+}
+
+
+.contact-form input {
+    width: calc(338vw / 375 * 100);
+    height: calc(40vw / 375 *100);
+    color: #C8C8C8;
+}
+
+
+.contact-form textarea {
+    height: calc(160vw / 375 *100);
+}
+
+
+.contact-submit input {
+    font-size: calc(14.4vw / 375 * 100);
+    color: #FFFFFF;
+    background-color: #24292E;
+    width: calc(200vw / 375 * 100);
+    margin-top: calc(15vw / 375 * 100);
+    height: calc(45vw / 375 * 100);
+}
+
+
+.contact-submit input:hover {
+    color: #24292E;
+    background-color: #FFFFFF;
+    cursor: pointer;
+}
+
+
+/* footer */
+footer {
+    background-color: #24292E;
+    text-align: center;
+    padding: 2vw 0;
+    font-size: calc(10vw / 375 * 100);
+    color: #FFFFFF;
+}
+
+
+/* pc */
+@media (min-width: 600px) {
+    /* header */
+    #header {
+        display: flex;
+        padding-bottom: 90px;
+    }
+
+
+    .header-title img {
+        width: 124px;
+        padding-left: 67px;
+        padding-top: 46px;
+    }
+
+
+    nav li a {
+        font-size: 14.4px;
+    }
+
+
+    nav li img {
+        width: 20px;
+    }
+
+
+    nav ul {
+        padding-left: 393px;
+        column-gap: 31px;
+        padding-top: 125px;
+    }
+
+
+    /* main */
+    .main-visual {
+        background-image: url(../img/mainvisual-pc.jpg);
+        background-size: cover;
+        width: 100%;
+        height: 420px;
+    }  
+    
+    
+    /* about */
+    #about {
+        margin-top: 80px;
+        margin-bottom: 127px;
+    }
+
+
+    .about-title {
+        font-size: 24px;
+    }
+
+
+    #about ul li {
+        font-size: 13px;
+        line-height: normal;
+    }
+
+
+    #about ul li br {
+        display: none;
+    }
+
+
+    #about ul {
+        margin-top: 66px;
+        padding-left: 58px;
+        margin-bottom: 31px;
+    }
+
+
+    #about ul li:first-child {
+        margin-bottom: 27px;
+    }
+
+
+    .about-text {
+        font-size: 13px;
+        padding-left: 57px;
+        line-height: 23px;
+        padding-right: 47px;
+    }
+
+
+
+    /* works */
+    #works {
+        margin-bottom: 129px;
+    }
+
+
+    .works-title {
+        font-size: 24px;
+        margin-bottom: 65px;
+    }
+
+
+    #works ul li img {
+        width: 264px;
+        margin-bottom: 23px;
+    }
+
+
+    #works ul {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        padding: 0 58px;
+    }
+
+
+    /* news */
+    .news-title {
+        font-size: 24px;
+        margin-bottom: 67px;
+    }
+
+
+    #news dt {
+        font-size: 14.4px;
+        margin-top: 13px;
+        margin-left: 17px;
+    }
+
+
+    #news dd {
+        font-size: 14.4px;
+        margin-left: 88px;
+        padding-bottom: -6px;
+        padding-top: 13px;
+        padding-bottom: 17px;
+        line-height: inherit;
+    }
+
+
+    .dl-line {
+        display: flex;
+        width: 844px;
+        margin-left: 57px;
+    }
+
+
+    /* contact */
+    #contact {
+        padding-top: 128px;
+        padding-bottom: 127px;
+    }
+
+
+    .contact-title {
+        font-size: 24px;
+        margin-bottom: 68px;
+    }
+
+
+    .contact-form label {
+        font-size: 14.4px;
+    }
+
+
+    .contact-form {
+        display: flex;
+        flex-direction: row;
+        margin-bottom: 10px;
+    }
+
+
+    .contact-form input {
+        width: 717px;
+        height: 38px;
+        margin-left: 76px;
+    }
+
+
+    .contact-form textarea {
+        width: 718px;
+        height: 154px;
+        margin-left: 47px;
+    }
+
+
+    form {
+        padding-left: 59px;
+    }
+
+
+    .contact-submit input {
+        font-size: 14.4px;
+        width: 200px;
+        height: 45px;
+        margin-top: 19px;
+        margin-left: -58px;
+    }
+
+
+    /* footer */
+    footer {
+        font-size: 10px;
+        padding:11px;
+    }
+
+}
